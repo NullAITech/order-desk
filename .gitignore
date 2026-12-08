@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+# Local-only config and caches: calendar credentials, geocode/store cache, tokens
+*.ics
+calendar.json
+.token
+.cookies/
+playwright-report/
+node_modules/
+
+# Screenshots made while testing, unless intentionally added under shots/
+tmp/
+*.tmp
